@@ -1,5 +1,12 @@
 # TorilScript
 
+## Which version should I download?
+
+- **TorilScript 4.1 (February 2026): the finished version.** Click `TorilScript.mpackage` in the list of files above, then the download button. The install steps are below.
+- **TorilScript 5.0 beta: the new version, still being tested.** Get it from the [Releases page](https://github.com/Hibbidy/TorilScript/releases). The install steps are there too. Expect some bugs, and copy your profile first.
+
+Not sure which one you have? Type `@version` in the game. 4.1 says `2/11/26`, and the beta says `5.0-beta` and a number.
+
 This is a Mudlet package for use with TorilMud: torilmud.org 9999
 
 To install the TorilScript mpackage in Mudlet:
